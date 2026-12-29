@@ -1,0 +1,6 @@
+NAMES                    IMAGE                               STATUS                        PORTS
+radaev-p1-trino-1        trinodb/trino:475                   Up About a minute (healthy)   127.0.0.1:18080->8080/tcp
+radaev-p1-minio-1        bitnamilegacy/minio:latest          Up 11 minutes                 127.0.0.1:19000->9000/tcp, 127.0.0.1:19001->9001/tcp
+radaev-p1-metabase-1     metabase/metabase:v0.55.12          Up 13 minutes                 127.0.0.1:13000->3000/tcp
+radaev-p1-lakekeeper-1   quay.io/lakekeeper/catalog:v0.9.3   Up 26 minutes                 127.0.0.1:18181->8181/tcp
+radaev-p1-db-1           postgres:16                         Up 26 minutes (healthy)       5432/tcp

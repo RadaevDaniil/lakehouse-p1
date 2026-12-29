@@ -1,0 +1,6 @@
+table,rows,files,bytes,columns
+bronze.customer,150000,1,8204728,"custkey bigint, name varchar, address varchar, nationkey bigint, phone varchar, acctbal double, mktsegment varchar, comment varchar"
+bronze.orders,1500000,2,36675341,"orderkey bigint, custkey bigint, orderstatus varchar, totalprice double, orderdate date, orderpriority varchar, clerk varchar, shippriority integer, comment varchar"
+bronze.lineitem,6001215,8,154348558,"orderkey bigint, partkey bigint, suppkey bigint, linenumber integer, quantity double, extendedprice double, discount double, tax double, returnflag varchar, linestatus varchar, shipdate date, commitdate date, receiptdate date, shipinstruct varchar, shipmode varchar, comment varchar"
+silver.large_orders,57,1,2361,"name varchar, custkey bigint, orderkey bigint, orderdate date, totalprice double, total_quantity double"
+gold.q18,57,1,2369,"name varchar, custkey bigint, orderkey bigint, orderdate date, totalprice double, total_quantity double"
