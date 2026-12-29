@@ -1,8 +1,8 @@
 import json,time,urllib.request as u,urllib.error
 env=dict(x.strip().split('=',1) for x in open('.env'))
-def api(url,data=None,headers=None):
+def api(url,data=None,headers=None,method=None):
     req=u.Request(url,json.dumps(data).encode() if data is not None else None,
-                  {'Content-Type':'application/json',**(headers or {})})
+                  {'Content-Type':'application/json',**(headers or {})},method=method)
     try:
         with u.urlopen(req,timeout=60) as f:
             return json.loads(f.read() or 'null')
